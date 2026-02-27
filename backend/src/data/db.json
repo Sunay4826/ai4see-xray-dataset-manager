@@ -1,0 +1,1261 @@
+{
+  "categories": [
+    {
+      "id": "fracture",
+      "name": "Fracture"
+    },
+    {
+      "id": "dental",
+      "name": "Dental"
+    },
+    {
+      "id": "spine-xray",
+      "name": "Spine Xray"
+    },
+    {
+      "id": "brain",
+      "name": "Brain"
+    },
+    {
+      "id": "chest",
+      "name": "Chest"
+    }
+  ],
+  "images": [
+    {
+      "id": "D2jiQ59QIo",
+      "filename": "20240402_122806_png.rf.658ff45b46c8b128fbd4f3db71266d90.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 32226,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:11:20.520Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772125880516-9gb5cI.jpg",
+      "publicUrl": "/uploads/1772125880516-9gb5cI.jpg"
+    },
+    {
+      "id": "hVLYO1Rm62",
+      "filename": "arm_010.png",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 123504,
+      "mimeType": "image/png",
+      "createdAt": "2026-02-26T17:23:48.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126628732-VuZvqg.png",
+      "publicUrl": "/uploads/1772126628732-VuZvqg.png"
+    },
+    {
+      "id": "XcnjpZRwHE",
+      "filename": "arm_009.png",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 162815,
+      "mimeType": "image/png",
+      "createdAt": "2026-02-26T17:23:48.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126628733-K_s8Il.png",
+      "publicUrl": "/uploads/1772126628733-K_s8Il.png"
+    },
+    {
+      "id": "_9YVFyjQH6",
+      "filename": "arm_005.png",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 184338,
+      "mimeType": "image/png",
+      "createdAt": "2026-02-26T17:23:48.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126628735-BA-CBj.png",
+      "publicUrl": "/uploads/1772126628735-BA-CBj.png"
+    },
+    {
+      "id": "W7LffCXUUi",
+      "filename": "arm_016.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 31890,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:23:48.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126628737-yuoN47.jpg",
+      "publicUrl": "/uploads/1772126628737-yuoN47.jpg"
+    },
+    {
+      "id": "HWGyZZN3x8",
+      "filename": "arm_027.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 20772,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:23:48.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126628738-pwnxqH.jpg",
+      "publicUrl": "/uploads/1772126628738-pwnxqH.jpg"
+    },
+    {
+      "id": "dwlUPGcnZc",
+      "filename": "arm_007.png",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 181053,
+      "mimeType": "image/png",
+      "createdAt": "2026-02-26T17:23:48.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126628738-aBHBk3.png",
+      "publicUrl": "/uploads/1772126628738-aBHBk3.png"
+    },
+    {
+      "id": "iV7L-hIRF3",
+      "filename": "arm_022.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 36880,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:23:48.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126628745-3dYQjO.jpg",
+      "publicUrl": "/uploads/1772126628745-3dYQjO.jpg"
+    },
+    {
+      "id": "vhVAX3WHfV",
+      "filename": "arm_003.png",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 86910,
+      "mimeType": "image/png",
+      "createdAt": "2026-02-26T17:23:48.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126628746-7qkA3X.png",
+      "publicUrl": "/uploads/1772126628746-7qkA3X.png"
+    },
+    {
+      "id": "sTfEzNsKCI",
+      "filename": "arm_008.png",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 76512,
+      "mimeType": "image/png",
+      "createdAt": "2026-02-26T17:23:48.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126628746-4C_t9_.png",
+      "publicUrl": "/uploads/1772126628746-4C_t9_.png"
+    },
+    {
+      "id": "dCXmLGkXqS",
+      "filename": "arm_012.png",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 92398,
+      "mimeType": "image/png",
+      "createdAt": "2026-02-26T17:23:48.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126628746-de1-q_.png",
+      "publicUrl": "/uploads/1772126628746-de1-q_.png"
+    },
+    {
+      "id": "nnnTPV93eH",
+      "filename": "arm_018.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 51924,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:23:48.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126628746-Km5BNt.jpg",
+      "publicUrl": "/uploads/1772126628746-Km5BNt.jpg"
+    },
+    {
+      "id": "QRcH1JnSFK",
+      "filename": "arm_011.png",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 149815,
+      "mimeType": "image/png",
+      "createdAt": "2026-02-26T17:23:48.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126628747-mDpgew.png",
+      "publicUrl": "/uploads/1772126628747-mDpgew.png"
+    },
+    {
+      "id": "Zx03gHF-xn",
+      "filename": "arm_013.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 37000,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:23:48.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126628747-pU0td8.jpg",
+      "publicUrl": "/uploads/1772126628747-pU0td8.jpg"
+    },
+    {
+      "id": "D7Jzi3ZAHP",
+      "filename": "arm_023.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 13990,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:23:48.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126628747-AK7CQF.jpg",
+      "publicUrl": "/uploads/1772126628747-AK7CQF.jpg"
+    },
+    {
+      "id": "4LbDRdAf4j",
+      "filename": "arm_021.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 24948,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:23:48.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126628747-mpKhG7.jpg",
+      "publicUrl": "/uploads/1772126628747-mpKhG7.jpg"
+    },
+    {
+      "id": "1JKeMeuO6Q",
+      "filename": "arm_014.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 45322,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:23:48.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126628747-gGdDyY.jpg",
+      "publicUrl": "/uploads/1772126628747-gGdDyY.jpg"
+    },
+    {
+      "id": "TUM4U4CPVV",
+      "filename": "arm_025.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 22890,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:23:48.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126628748-BVeVgk.jpg",
+      "publicUrl": "/uploads/1772126628748-BVeVgk.jpg"
+    },
+    {
+      "id": "eBKadCXTQD",
+      "filename": "arm_006.png",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 193900,
+      "mimeType": "image/png",
+      "createdAt": "2026-02-26T17:23:48.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126628748-tsRXg2.png",
+      "publicUrl": "/uploads/1772126628748-tsRXg2.png"
+    },
+    {
+      "id": "QOkYI1ZMTQ",
+      "filename": "arm_019.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 22698,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:23:48.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126628749-tZqEkL.jpg",
+      "publicUrl": "/uploads/1772126628749-tZqEkL.jpg"
+    },
+    {
+      "id": "lJmEbnpFKo",
+      "filename": "arm_002.png",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 81912,
+      "mimeType": "image/png",
+      "createdAt": "2026-02-26T17:23:48.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126628749-mu38fN.png",
+      "publicUrl": "/uploads/1772126628749-mu38fN.png"
+    },
+    {
+      "id": "DPH9vuTZzu",
+      "filename": "arm_001.png",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 117144,
+      "mimeType": "image/png",
+      "createdAt": "2026-02-26T17:23:48.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126628750-BkZt6Q.png",
+      "publicUrl": "/uploads/1772126628750-BkZt6Q.png"
+    },
+    {
+      "id": "8LEjVUkOaT",
+      "filename": "arm_017.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 71832,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:23:48.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126628751-Gs8ugT.jpg",
+      "publicUrl": "/uploads/1772126628751-Gs8ugT.jpg"
+    },
+    {
+      "id": "Eyi5L0Zjc4",
+      "filename": "arm_015.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 70632,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:23:48.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126628751-GipvU7.jpg",
+      "publicUrl": "/uploads/1772126628751-GipvU7.jpg"
+    },
+    {
+      "id": "zry5xur9jP",
+      "filename": "arm_020.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 25818,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:23:48.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126628751-Exujil.jpg",
+      "publicUrl": "/uploads/1772126628751-Exujil.jpg"
+    },
+    {
+      "id": "16HZ06dXYP",
+      "filename": "arm_004.png",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 121945,
+      "mimeType": "image/png",
+      "createdAt": "2026-02-26T17:23:48.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126628751-PY7x0g.png",
+      "publicUrl": "/uploads/1772126628751-PY7x0g.png"
+    },
+    {
+      "id": "Bnzu3Dvug0",
+      "filename": "arm_024.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 17975,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:23:48.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126628752-xv0mLU.jpg",
+      "publicUrl": "/uploads/1772126628752-xv0mLU.jpg"
+    },
+    {
+      "id": "gi-23Mizbl",
+      "filename": "arm_026.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 26597,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:23:48.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126628752-F0zE3-.jpg",
+      "publicUrl": "/uploads/1772126628752-F0zE3-.jpg"
+    },
+    {
+      "id": "qYh4Ha-2lq",
+      "filename": "dental_033.png",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 3741660,
+      "mimeType": "image/png",
+      "createdAt": "2026-02-26T17:26:25.946Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126785928-ww6kDn.png",
+      "publicUrl": "/uploads/1772126785928-ww6kDn.png"
+    },
+    {
+      "id": "G4IqDAMykx",
+      "filename": "dental_imtkaggleteam_dental_radiography_6920face2aad.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 18176,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:26:25.946Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126785938-3h8IP3.jpg",
+      "publicUrl": "/uploads/1772126785938-3h8IP3.jpg"
+    },
+    {
+      "id": "RrV3Bw9o-v",
+      "filename": "dental_imtkaggleteam_dental_radiography_7742fe291f61.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 18549,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:26:25.946Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126785939-ChH33k.jpg",
+      "publicUrl": "/uploads/1772126785939-ChH33k.jpg"
+    },
+    {
+      "id": "CX4PtkOOu-",
+      "filename": "dental_imtkaggleteam_dental_radiography_b45393f94a50.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 16942,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:26:25.946Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126785939-6jq-X_.jpg",
+      "publicUrl": "/uploads/1772126785939-6jq-X_.jpg"
+    },
+    {
+      "id": "1SwxeCnKI2",
+      "filename": "dental_imtkaggleteam_dental_radiography_61fb35c6b4c7.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 17019,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:26:25.946Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126785939-No79S9.jpg",
+      "publicUrl": "/uploads/1772126785939-No79S9.jpg"
+    },
+    {
+      "id": "aWH32R1IU2",
+      "filename": "dental_imtkaggleteam_dental_radiography_70da64ceb16f.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 14869,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:26:25.946Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126785939-_S7n2o.jpg",
+      "publicUrl": "/uploads/1772126785939-_S7n2o.jpg"
+    },
+    {
+      "id": "OVV7OXo437",
+      "filename": "dental_imtkaggleteam_dental_radiography_a7ce22401a2c.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 16525,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:26:25.946Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126785939-pU_U_F.jpg",
+      "publicUrl": "/uploads/1772126785939-pU_U_F.jpg"
+    },
+    {
+      "id": "ZenNKHYWdA",
+      "filename": "dental_imtkaggleteam_dental_radiography_90d7774d96b2.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 14281,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:26:25.946Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126785939-dQ_Qxg.jpg",
+      "publicUrl": "/uploads/1772126785939-dQ_Qxg.jpg"
+    },
+    {
+      "id": "KdLJAPipFj",
+      "filename": "dental_imtkaggleteam_dental_radiography_b15f90833379.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 15391,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:26:25.946Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126785939-uzrv39.jpg",
+      "publicUrl": "/uploads/1772126785939-uzrv39.jpg"
+    },
+    {
+      "id": "H74g02bTyZ",
+      "filename": "dental_imtkaggleteam_dental_radiography_94ea1128a827.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 13173,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:26:25.946Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126785939-wqMoSZ.jpg",
+      "publicUrl": "/uploads/1772126785939-wqMoSZ.jpg"
+    },
+    {
+      "id": "aN9atflKiB",
+      "filename": "dental_imtkaggleteam_dental_radiography_622b15292135.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 15320,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:26:25.946Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126785939-DMcTUK.jpg",
+      "publicUrl": "/uploads/1772126785939-DMcTUK.jpg"
+    },
+    {
+      "id": "8vuu_mdlFf",
+      "filename": "dental_imtkaggleteam_dental_radiography_7e59ff277552.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 16373,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:26:25.946Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126785940-zPhoZg.jpg",
+      "publicUrl": "/uploads/1772126785940-zPhoZg.jpg"
+    },
+    {
+      "id": "ED0ea_cOES",
+      "filename": "dental_imtkaggleteam_dental_radiography_7868a9672d43.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 15847,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:26:25.946Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126785940-8gtjFm.jpg",
+      "publicUrl": "/uploads/1772126785940-8gtjFm.jpg"
+    },
+    {
+      "id": "kw_TKfmAro",
+      "filename": "dental_imtkaggleteam_dental_radiography_a4056f114f2a.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 14343,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:26:25.946Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126785940-qL0gC4.jpg",
+      "publicUrl": "/uploads/1772126785940-qL0gC4.jpg"
+    },
+    {
+      "id": "lcpR_ZlIzz",
+      "filename": "dental_imtkaggleteam_dental_radiography_c68725a5ee41.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 14092,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:26:25.946Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126785940-nFoq3i.jpg",
+      "publicUrl": "/uploads/1772126785940-nFoq3i.jpg"
+    },
+    {
+      "id": "vpWwFmzo2h",
+      "filename": "dental_imtkaggleteam_dental_radiography_b34ef682d6fd.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 15043,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:26:25.946Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126785940-VgSrYY.jpg",
+      "publicUrl": "/uploads/1772126785940-VgSrYY.jpg"
+    },
+    {
+      "id": "VTSTIe-j4E",
+      "filename": "dental_imtkaggleteam_dental_radiography_665f8afc0cbf.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 21875,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:26:25.946Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126785940-esSwbt.jpg",
+      "publicUrl": "/uploads/1772126785940-esSwbt.jpg"
+    },
+    {
+      "id": "_U6GT46gaC",
+      "filename": "dental_imtkaggleteam_dental_radiography_7d7ad7928208.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 18119,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:26:25.946Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126785940-VBOn3t.jpg",
+      "publicUrl": "/uploads/1772126785940-VBOn3t.jpg"
+    },
+    {
+      "id": "3NhGybezJP",
+      "filename": "dental_imtkaggleteam_dental_radiography_ad36b841451b.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 14845,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:26:25.946Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126785940-f-J0qn.jpg",
+      "publicUrl": "/uploads/1772126785940-f-J0qn.jpg"
+    },
+    {
+      "id": "KqTGzKN7NR",
+      "filename": "dental_imtkaggleteam_dental_radiography_b5c484e00658.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 15378,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:26:25.946Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126785941-tA5BF6.jpg",
+      "publicUrl": "/uploads/1772126785941-tA5BF6.jpg"
+    },
+    {
+      "id": "R-fEsebWLB",
+      "filename": "dental_imtkaggleteam_dental_radiography_ba5d122c3d0d.jpg",
+      "categoryId": "fracture",
+      "tags": [
+        "xray"
+      ],
+      "size": 14291,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:26:25.946Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126785941-2krW2s.jpg",
+      "publicUrl": "/uploads/1772126785941-2krW2s.jpg"
+    },
+    {
+      "id": "0N5RNgk7be",
+      "filename": "dental_imtkaggleteam_dental_radiography_6920face2aad.jpg",
+      "categoryId": "dental",
+      "tags": [
+        "xray"
+      ],
+      "size": 18176,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:02.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126822750-hBOQo6.jpg",
+      "publicUrl": "/uploads/1772126822750-hBOQo6.jpg"
+    },
+    {
+      "id": "9ssmGUvaRx",
+      "filename": "dental_imtkaggleteam_dental_radiography_7742fe291f61.jpg",
+      "categoryId": "dental",
+      "tags": [
+        "xray"
+      ],
+      "size": 18549,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:02.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126822750-TPQNVG.jpg",
+      "publicUrl": "/uploads/1772126822750-TPQNVG.jpg"
+    },
+    {
+      "id": "1QD3QS2SSz",
+      "filename": "dental_imtkaggleteam_dental_radiography_b45393f94a50.jpg",
+      "categoryId": "dental",
+      "tags": [
+        "xray"
+      ],
+      "size": 16942,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:02.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126822750-aupdE8.jpg",
+      "publicUrl": "/uploads/1772126822750-aupdE8.jpg"
+    },
+    {
+      "id": "KUW00dakk9",
+      "filename": "dental_imtkaggleteam_dental_radiography_61fb35c6b4c7.jpg",
+      "categoryId": "dental",
+      "tags": [
+        "xray"
+      ],
+      "size": 17019,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:02.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126822750-zp-07e.jpg",
+      "publicUrl": "/uploads/1772126822750-zp-07e.jpg"
+    },
+    {
+      "id": "FAqCN1PP-R",
+      "filename": "dental_imtkaggleteam_dental_radiography_70da64ceb16f.jpg",
+      "categoryId": "dental",
+      "tags": [
+        "xray"
+      ],
+      "size": 14869,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:02.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126822750-4CXJG7.jpg",
+      "publicUrl": "/uploads/1772126822750-4CXJG7.jpg"
+    },
+    {
+      "id": "y8W3QFnIfq",
+      "filename": "dental_imtkaggleteam_dental_radiography_a7ce22401a2c.jpg",
+      "categoryId": "dental",
+      "tags": [
+        "xray"
+      ],
+      "size": 16525,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:02.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126822750-atiCCM.jpg",
+      "publicUrl": "/uploads/1772126822750-atiCCM.jpg"
+    },
+    {
+      "id": "fWVkEprR_t",
+      "filename": "dental_imtkaggleteam_dental_radiography_90d7774d96b2.jpg",
+      "categoryId": "dental",
+      "tags": [
+        "xray"
+      ],
+      "size": 14281,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:02.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126822750-NPlpbx.jpg",
+      "publicUrl": "/uploads/1772126822750-NPlpbx.jpg"
+    },
+    {
+      "id": "DaOnRqiOWP",
+      "filename": "dental_imtkaggleteam_dental_radiography_b15f90833379.jpg",
+      "categoryId": "dental",
+      "tags": [
+        "xray"
+      ],
+      "size": 15391,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:02.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126822750-Z_0GXU.jpg",
+      "publicUrl": "/uploads/1772126822750-Z_0GXU.jpg"
+    },
+    {
+      "id": "M3U8kLqL5O",
+      "filename": "dental_imtkaggleteam_dental_radiography_94ea1128a827.jpg",
+      "categoryId": "dental",
+      "tags": [
+        "xray"
+      ],
+      "size": 13173,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:02.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126822751-yYY0ea.jpg",
+      "publicUrl": "/uploads/1772126822751-yYY0ea.jpg"
+    },
+    {
+      "id": "WH9NF72FZI",
+      "filename": "dental_imtkaggleteam_dental_radiography_622b15292135.jpg",
+      "categoryId": "dental",
+      "tags": [
+        "xray"
+      ],
+      "size": 15320,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:02.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126822751-t3BtkR.jpg",
+      "publicUrl": "/uploads/1772126822751-t3BtkR.jpg"
+    },
+    {
+      "id": "SuGXdJ-KkM",
+      "filename": "dental_imtkaggleteam_dental_radiography_7e59ff277552.jpg",
+      "categoryId": "dental",
+      "tags": [
+        "xray"
+      ],
+      "size": 16373,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:02.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126822751-IsDfyU.jpg",
+      "publicUrl": "/uploads/1772126822751-IsDfyU.jpg"
+    },
+    {
+      "id": "_3dHHX3Xtb",
+      "filename": "dental_imtkaggleteam_dental_radiography_7868a9672d43.jpg",
+      "categoryId": "dental",
+      "tags": [
+        "xray"
+      ],
+      "size": 15847,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:02.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126822751-lQgP0S.jpg",
+      "publicUrl": "/uploads/1772126822751-lQgP0S.jpg"
+    },
+    {
+      "id": "Q_wWMTltQC",
+      "filename": "dental_imtkaggleteam_dental_radiography_a4056f114f2a.jpg",
+      "categoryId": "dental",
+      "tags": [
+        "xray"
+      ],
+      "size": 14343,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:02.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126822751-9E_3gB.jpg",
+      "publicUrl": "/uploads/1772126822751-9E_3gB.jpg"
+    },
+    {
+      "id": "uXgS0dEea6",
+      "filename": "dental_imtkaggleteam_dental_radiography_c68725a5ee41.jpg",
+      "categoryId": "dental",
+      "tags": [
+        "xray"
+      ],
+      "size": 14092,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:02.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126822752-E-QiIg.jpg",
+      "publicUrl": "/uploads/1772126822752-E-QiIg.jpg"
+    },
+    {
+      "id": "LPzy288SXg",
+      "filename": "dental_imtkaggleteam_dental_radiography_b34ef682d6fd.jpg",
+      "categoryId": "dental",
+      "tags": [
+        "xray"
+      ],
+      "size": 15043,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:02.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126822752-ufvwjW.jpg",
+      "publicUrl": "/uploads/1772126822752-ufvwjW.jpg"
+    },
+    {
+      "id": "9t0Gy9WsZb",
+      "filename": "dental_imtkaggleteam_dental_radiography_665f8afc0cbf.jpg",
+      "categoryId": "dental",
+      "tags": [
+        "xray"
+      ],
+      "size": 21875,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:02.756Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126822752-Yn_X4l.jpg",
+      "publicUrl": "/uploads/1772126822752-Yn_X4l.jpg"
+    },
+    {
+      "id": "xHT6zcLYYv",
+      "filename": "N146, Rt TAIS, M, 16 Yrs.jpg",
+      "categoryId": "spine-xray",
+      "tags": [
+        "xray"
+      ],
+      "size": 10068,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:22.996Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126842990-8IckFW.jpg",
+      "publicUrl": "/uploads/1772126842990-8IckFW.jpg"
+    },
+    {
+      "id": "K1jjhCsCpZ",
+      "filename": "N128, Rt TAIS, F, 14 Yrs.jpg",
+      "categoryId": "spine-xray",
+      "tags": [
+        "xray"
+      ],
+      "size": 12199,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:22.996Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126842990-E-XiXi.jpg",
+      "publicUrl": "/uploads/1772126842990-E-XiXi.jpg"
+    },
+    {
+      "id": "O1gW5_FUiI",
+      "filename": "N104, Lt TL AIS, F, 20 Yrs.jpg",
+      "categoryId": "spine-xray",
+      "tags": [
+        "xray"
+      ],
+      "size": 11281,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:22.996Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126842990-gVCBlf.jpg",
+      "publicUrl": "/uploads/1772126842990-gVCBlf.jpg"
+    },
+    {
+      "id": "Nj93cI4NN-",
+      "filename": "N93, Rt TL AIS, F, 14 Yrs.jpg",
+      "categoryId": "spine-xray",
+      "tags": [
+        "xray"
+      ],
+      "size": 7404,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:22.996Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126842990-qFxmEl.jpg",
+      "publicUrl": "/uploads/1772126842990-qFxmEl.jpg"
+    },
+    {
+      "id": "8aHBRUYaAe",
+      "filename": "N40,S,20,F_1_0.jpg",
+      "categoryId": "spine-xray",
+      "tags": [
+        "xray"
+      ],
+      "size": 8039,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:22.996Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126842991-glwNQb.jpg",
+      "publicUrl": "/uploads/1772126842991-glwNQb.jpg"
+    },
+    {
+      "id": "aAbM8rgj6A",
+      "filename": "N73, Lt LAIS, F, 14 Yrs.jpg",
+      "categoryId": "spine-xray",
+      "tags": [
+        "xray"
+      ],
+      "size": 7717,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:22.996Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126842991--Qaf-g.jpg",
+      "publicUrl": "/uploads/1772126842991--Qaf-g.jpg"
+    },
+    {
+      "id": "xIxt50tJXn",
+      "filename": "N111, Rt TAIS, F, 13 Yrs.jpg",
+      "categoryId": "spine-xray",
+      "tags": [
+        "xray"
+      ],
+      "size": 11263,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:22.996Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126842991-SDYzd7.jpg",
+      "publicUrl": "/uploads/1772126842991-SDYzd7.jpg"
+    },
+    {
+      "id": "Tx1mjzm3-7",
+      "filename": "N102, Rt TAIS, F, 14 Yrs.jpg",
+      "categoryId": "spine-xray",
+      "tags": [
+        "xray"
+      ],
+      "size": 11812,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:22.996Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126842992-6cOpJA.jpg",
+      "publicUrl": "/uploads/1772126842992-6cOpJA.jpg"
+    },
+    {
+      "id": "USkUVd1P6z",
+      "filename": "N2,S,5,F_1_0.jpg",
+      "categoryId": "spine-xray",
+      "tags": [
+        "xray"
+      ],
+      "size": 8827,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:22.996Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126842992-iyqVzL.jpg",
+      "publicUrl": "/uploads/1772126842992-iyqVzL.jpg"
+    },
+    {
+      "id": "AFg7StjzPb",
+      "filename": "N147, Rt TL AIS, F, 17 Yrs.jpg",
+      "categoryId": "spine-xray",
+      "tags": [
+        "xray"
+      ],
+      "size": 10562,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:22.996Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126842992-WPmQYO.jpg",
+      "publicUrl": "/uploads/1772126842992-WPmQYO.jpg"
+    },
+    {
+      "id": "ynw1YWq3qG",
+      "filename": "N115, Rt T and Lt L AIS, F, 10 Yrs.jpg",
+      "categoryId": "spine-xray",
+      "tags": [
+        "xray"
+      ],
+      "size": 14527,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:22.996Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126842992-ejf3K-.jpg",
+      "publicUrl": "/uploads/1772126842992-ejf3K-.jpg"
+    },
+    {
+      "id": "OAMijWxrWG",
+      "filename": "N26, Rt TAIS, F, 11 yrs.jpg",
+      "categoryId": "spine-xray",
+      "tags": [
+        "xray"
+      ],
+      "size": 8796,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:22.996Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126842992-kNysLO.jpg",
+      "publicUrl": "/uploads/1772126842992-kNysLO.jpg"
+    },
+    {
+      "id": "zxoGTxgvqJ",
+      "filename": "brain_31.jpg",
+      "categoryId": "brain",
+      "tags": [
+        "xray"
+      ],
+      "size": 24959,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:38.081Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126858076-FUClnD.jpg",
+      "publicUrl": "/uploads/1772126858076-FUClnD.jpg"
+    },
+    {
+      "id": "rOm7aHD4BN",
+      "filename": "brain_32.jpg",
+      "categoryId": "brain",
+      "tags": [
+        "xray"
+      ],
+      "size": 25164,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:38.081Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126858076-dwgLLK.jpg",
+      "publicUrl": "/uploads/1772126858076-dwgLLK.jpg"
+    },
+    {
+      "id": "DLDYRGcQ34",
+      "filename": "brain_40.jpg",
+      "categoryId": "brain",
+      "tags": [
+        "xray"
+      ],
+      "size": 30682,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:38.081Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126858076-gkLlBf.jpg",
+      "publicUrl": "/uploads/1772126858076-gkLlBf.jpg"
+    },
+    {
+      "id": "KvMTSajV_T",
+      "filename": "brain_05.jpg",
+      "categoryId": "brain",
+      "tags": [
+        "xray"
+      ],
+      "size": 39383,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:38.081Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126858077-TT8kpI.jpg",
+      "publicUrl": "/uploads/1772126858077-TT8kpI.jpg"
+    },
+    {
+      "id": "Jjo_6aLKZg",
+      "filename": "brain_07.jpg",
+      "categoryId": "brain",
+      "tags": [
+        "xray"
+      ],
+      "size": 26733,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:38.081Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126858077-cE-ooa.jpg",
+      "publicUrl": "/uploads/1772126858077-cE-ooa.jpg"
+    },
+    {
+      "id": "5xgSTnSmlL",
+      "filename": "brain_09.jpg",
+      "categoryId": "brain",
+      "tags": [
+        "xray"
+      ],
+      "size": 30220,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:38.081Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126858077-k5dRVT.jpg",
+      "publicUrl": "/uploads/1772126858077-k5dRVT.jpg"
+    },
+    {
+      "id": "OkeYmEmHZ3",
+      "filename": "brain_10.jpg",
+      "categoryId": "brain",
+      "tags": [
+        "xray"
+      ],
+      "size": 28680,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:38.081Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126858077-E0L0UY.jpg",
+      "publicUrl": "/uploads/1772126858077-E0L0UY.jpg"
+    },
+    {
+      "id": "UHKww2otBr",
+      "filename": "brain_08.jpg",
+      "categoryId": "brain",
+      "tags": [
+        "xray"
+      ],
+      "size": 27278,
+      "mimeType": "image/jpeg",
+      "createdAt": "2026-02-26T17:27:38.081Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126858078-c2dxha.jpg",
+      "publicUrl": "/uploads/1772126858078-c2dxha.jpg"
+    },
+    {
+      "id": "8FEyK7h-99",
+      "filename": "foot_001.png",
+      "categoryId": "chest",
+      "tags": [
+        "xray"
+      ],
+      "size": 151465,
+      "mimeType": "image/png",
+      "createdAt": "2026-02-26T17:27:58.975Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126878967-8lIgnn.png",
+      "publicUrl": "/uploads/1772126878967-8lIgnn.png"
+    },
+    {
+      "id": "tkQBci7K4n",
+      "filename": "foot_006.png",
+      "categoryId": "chest",
+      "tags": [
+        "xray"
+      ],
+      "size": 139198,
+      "mimeType": "image/png",
+      "createdAt": "2026-02-26T17:27:58.975Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126878968-aRAVxE.png",
+      "publicUrl": "/uploads/1772126878968-aRAVxE.png"
+    },
+    {
+      "id": "2hSHi1gtER",
+      "filename": "foot_020.png",
+      "categoryId": "chest",
+      "tags": [
+        "xray"
+      ],
+      "size": 64952,
+      "mimeType": "image/png",
+      "createdAt": "2026-02-26T17:27:58.975Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126878969-XaXv7s.png",
+      "publicUrl": "/uploads/1772126878969-XaXv7s.png"
+    },
+    {
+      "id": "lfwDn0jLYX",
+      "filename": "foot_004.png",
+      "categoryId": "chest",
+      "tags": [
+        "xray"
+      ],
+      "size": 206916,
+      "mimeType": "image/png",
+      "createdAt": "2026-02-26T17:27:58.975Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126878969-r0zMgw.png",
+      "publicUrl": "/uploads/1772126878969-r0zMgw.png"
+    },
+    {
+      "id": "dcgFPmjN6h",
+      "filename": "foot_017.png",
+      "categoryId": "chest",
+      "tags": [
+        "xray"
+      ],
+      "size": 79268,
+      "mimeType": "image/png",
+      "createdAt": "2026-02-26T17:27:58.975Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126878970-aFiagm.png",
+      "publicUrl": "/uploads/1772126878970-aFiagm.png"
+    },
+    {
+      "id": "awAdoQBS9m",
+      "filename": "foot_007.png",
+      "categoryId": "chest",
+      "tags": [
+        "xray"
+      ],
+      "size": 214018,
+      "mimeType": "image/png",
+      "createdAt": "2026-02-26T17:27:58.975Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126878971-ovLfO7.png",
+      "publicUrl": "/uploads/1772126878971-ovLfO7.png"
+    },
+    {
+      "id": "TwWUPh5d37",
+      "filename": "foot_013.png",
+      "categoryId": "chest",
+      "tags": [
+        "xray"
+      ],
+      "size": 68127,
+      "mimeType": "image/png",
+      "createdAt": "2026-02-26T17:27:58.975Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126878972-DkF3Sn.png",
+      "publicUrl": "/uploads/1772126878972-DkF3Sn.png"
+    },
+    {
+      "id": "pxoDdJbVuy",
+      "filename": "foot_022.png",
+      "categoryId": "chest",
+      "tags": [
+        "xray"
+      ],
+      "size": 94033,
+      "mimeType": "image/png",
+      "createdAt": "2026-02-26T17:27:58.975Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126878972-rzWWPb.png",
+      "publicUrl": "/uploads/1772126878972-rzWWPb.png"
+    },
+    {
+      "id": "SR6nggZtdF",
+      "filename": "foot_023.png",
+      "categoryId": "chest",
+      "tags": [
+        "xray"
+      ],
+      "size": 295328,
+      "mimeType": "image/png",
+      "createdAt": "2026-02-26T17:27:58.975Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126878972-TFvLe5.png",
+      "publicUrl": "/uploads/1772126878972-TFvLe5.png"
+    },
+    {
+      "id": "PwsFp095me",
+      "filename": "foot_011.png",
+      "categoryId": "chest",
+      "tags": [
+        "xray"
+      ],
+      "size": 50858,
+      "mimeType": "image/png",
+      "createdAt": "2026-02-26T17:27:58.975Z",
+      "filePath": "/Users/sunayrevad/Desktop/wpproject/backend/src/uploads/1772126878974-cDsD5C.png",
+      "publicUrl": "/uploads/1772126878974-cDsD5C.png"
+    }
+  ]
+}
